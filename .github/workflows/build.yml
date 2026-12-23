@@ -14,5 +14,12 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-      - name: Check workspace
-        run: ls -la
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build with Gradle
+        run: gradle build --no-daemon
+      - name: Upload JAR artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zn-ability-gui-jar
+          path: build/libs/*.jar
