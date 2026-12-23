@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "zn_ability_gui",
+  "version": "0.1.0",
+  "name": "ZN Ability GUI",
+  "description": "Right-click ability chest GUI for PvP.",
+  "authors": ["zn-10-zn"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zn.abilitygui.ZnAbilityGuiMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+  }
+}
